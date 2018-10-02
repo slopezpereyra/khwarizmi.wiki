@@ -24,20 +24,20 @@ This is a list of the methods and attributes we can access and use for linear eq
 
 ### Attributes
 
-- form : returns as a string the form of this linear equation.
-- x_mult : returns the value by which x is multiplied as a string.
-- y_mult : returns the value by which y is multiplied as a string.
-- slope : returns the slope of this linear equation.
-- y_intercept : returns the y intercept of this linear equation.
+- **form** : returns as a string the form of this linear equation.
+- **x_mult** : returns the value by which x is multiplied as a string.
+- **y_mult** : returns the value by which y is multiplied as a string.
+- **slope** : returns the slope of this linear equation.
+- **y_intercept** : returns the y intercept of this linear equation.
 
 ### Methods
 
-- get_point(x_value) : returns the point formed by this equation when x equals x_value.
-- points(a, b) : returns the set of points formed by this equation for values of x from a to b.
-- graph(points, y_label, x_label) : plots a graph of the points passed as argument for this equation, with
+- **get_point**(int: _x_value_) : returns the point formed by this equation when x equals x_value.
+- **points**(int: _a_, int: _b_) : returns the set of points formed by this equation for values of x from a to b.
+- **graph**(list of tuples: _points_, str: _y_label_, str: _x_label_) : plots a graph of the points passed as argument for this equation, with
 optional labels for the y and the x axis.
-- solve_for(variable, value, show) : solves the equation when variable ('x' or 'y') is equal to value. If the optional argument _show_ is __True__ the sorted equation will be printed with the variable replaced by the value. 
-- express_as(str: form) : returns this equation as an instance of the class form and expressed as that form.
+- **solve_for**(str: _variable_, int/float: _value_, bool: _show_) : solves the equation when variable ('x' or 'y') is equal to value. If the optional argument _show_ is __True__ the sorted equation will be printed with the variable replaced by the value. 
+- **express_as**(str: _form_) : returns this equation as an instance of the class form and expressed as that form.
 
 #### [See some examples](https://github.com/lpereyrasantiago/khwarizmi/blob/master/docs/sample_code.md)
 
