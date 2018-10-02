@@ -39,7 +39,5 @@ optional labels for the y and the x axis.
 - solve_for(variable, value, show) : solves the equation when variable ('x' or 'y') is equal to value. If the optional argument _show_ is __True__ the sorted equation will be printed with the variable replaced by the value. 
 - express_as(str: form) : returns this equation as an instance of the class form and expressed as that form.
 
-### Examples:
-
-Given the object `equation = SlopeIntercept('y = 2x + 5')`
+#### [See some examples](https://github.com/lpereyrasantiago/khwarizmi/edit/master/docs/sample_code.md)
 
