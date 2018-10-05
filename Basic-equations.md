@@ -22,6 +22,9 @@ There are several statements we can use to access our equation's data and perfor
 
 #### Methods
 
-- **
+- **sort_equation()** : returns the equation sorted to be solved.
+- **solve(_bool_: show)** : returns the solution of the equation. If argument show is True, prints the steps taken to solve the equation (simplifying, sorting, solving).
+
+#### [See some examples!](https://github.com/lpereyrasantiago/khwarizmi/blob/master/docs/sample_code.md)
 
 
