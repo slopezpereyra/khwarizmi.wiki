@@ -20,4 +20,8 @@ There are several statements we can use to access our equation's data and perfor
 - **sol_side** : returns only the solution side of this equation.
 - **incognito** : returns the unknown value of this equation.
 
+#### Methods
+
+- **
+
 
